@@ -1,4 +1,4 @@
-<br>
+<h1 id="toc_0"># ODG产品更改方案</h1>
 
 <table>
 <thead>
@@ -34,7 +34,7 @@
 
 <ul>
 <li>
-<a href="#toc_0">ODG产品更改方案</a>
+<a href="#toc_0"># ODG产品更改方案</a>
 <ul>
 <li>
 <a href="#toc_1">1. 背景</a>
@@ -113,7 +113,7 @@
 <p><a href="https://play.google.com/store/apps/details?id=com.appkarma.app&amp;hl=en">https://play.google.com/store/apps/details?id=com.appkarma.app&amp;hl=en</a></p>
 </blockquote>
 
-<p><img src="http://oank2tr1f.bkt.clouddn.com/15033033929387.jpg" alt="" style="width:400px;"/></p>
+<p><img src="http://oank2tr1f.bkt.clouddn.com/15033033929387.jpg" width="400" alt=""/></p>
 
 <h3 id="toc_4">2. AppBounty</h3>
 
@@ -121,7 +121,7 @@
 <p><a href="https://play.google.com/store/apps/details?id=net.appbounty.android&amp;hl=en">https://play.google.com/store/apps/details?id=net.appbounty.android&amp;hl=en</a></p>
 </blockquote>
 
-<p><img src="http://oank2tr1f.bkt.clouddn.com/15033036348080.jpg" alt="" style="width:200px;"/></p>
+<p><img src="http://oank2tr1f.bkt.clouddn.com/15033036348080.jpg" width="200"alt=""/></p>
 
 <h3 id="toc_5">3. Cash for Apps</h3>
 
@@ -129,7 +129,7 @@
 <p><a href="https://play.google.com/store/apps/details?id=com.mobvantage.CashForApps&amp;hl=en">https://play.google.com/store/apps/details?id=com.mobvantage.CashForApps&amp;hl=en</a></p>
 </blockquote>
 
-<p><img src="http://oank2tr1f.bkt.clouddn.com/15033033117434.jpg" alt="" style="width:400px;"/></p>
+<p><img src="http://oank2tr1f.bkt.clouddn.com/15033033117434.jpg" width="200"alt=""/></p>
 
 <h3 id="toc_6">4. Lucky Day</h3>
 
@@ -137,7 +137,7 @@
 <p><a href="https://play.google.com/store/apps/details?id=com.luckyday.app&amp;hl=en">https://play.google.com/store/apps/details?id=com.luckyday.app&amp;hl=en</a></p>
 </blockquote>
 
-<p><img src="http://oank2tr1f.bkt.clouddn.com/15033038581337.jpg" alt="" style="width:200px;"/></p>
+<p><img src="http://oank2tr1f.bkt.clouddn.com/15033038581337.jpg" width="200"alt=""/></p>
 
 <h2 id="toc_7">3. 产品变更</h2>
 
@@ -177,7 +177,7 @@
 <li><p>增加直接兑换</p></li>
 </ul>
 
-<p><img src="http://oank2tr1f.bkt.clouddn.com/15034846411920.png" alt="" style="width:200px;"/>  <img src="http://oank2tr1f.bkt.clouddn.com/15034846344773.png" alt="" style="width:200px;"/>   </p>
+<p><img src="http://oank2tr1f.bkt.clouddn.com/15034846411920.png" width="200"alt=""/>  <img src="http://oank2tr1f.bkt.clouddn.com/15034846344773.png" width="200"alt=""/>   </p>
 
 <h3 id="toc_13">6. 购买份数限制</h3>
 
@@ -249,7 +249,7 @@
 <li><p>增加分享组件，可分享至Facebook/Twitter/Whatsapp</p></li>
 <li><p>产品原型</p>
 
-<p><img src="http://oank2tr1f.bkt.clouddn.com/20170822150337031685712.png" alt=""/></p></li>
+<p><img src="http://oank2tr1f.bkt.clouddn.com/20170822150337031685712.png" width="200"alt=""/></p></li>
 </ul>
 
 <h3 id="toc_17">10. 引导完善用户信息</h3>
