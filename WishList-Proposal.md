@@ -43,9 +43,9 @@
 	
 ## 3. 产品原型
 
-> http://oank2tr1f.bkt.clouddn.com/20170821150330573432161.png
+> http://oank2tr1f.bkt.clouddn.com/20170824150356951679837.png
 
-![](http://oank2tr1f.bkt.clouddn.com/20170821150330573432161.png?imageView2/2/w/800)
+![](http://oank2tr1f.bkt.clouddn.com/20170824150356951679837.png?imageView2/2/w/1000)
 
 
 
