@@ -1,9 +1,12 @@
+# ODG产品更改方案
+
 | Version | Date | Author(s) | Notes |
 | --- | --- | --- | --- |
 | v1.0 | 2017/08/21 | Mark | 初稿 |
 | v1.1 | 2017/08/22 | Mark | 增加#10 完善用户信息/ #11机器人控制 |
 | v1.2 | 2017/08/23 | Mark | 增加直接兑换功能 |
 
+[toc]
 
 ## 1. 背景
 
@@ -16,7 +19,7 @@
 
 > https://play.google.com/store/apps/details?id=com.appkarma.app&hl=en
 		 
-![-w400](http://oank2tr1f.bkt.clouddn.com/15033033929387.jpg)
+![-w200](http://oank2tr1f.bkt.clouddn.com/15033033929387.jpg)
 
 ### 2. AppBounty
 
@@ -34,7 +37,7 @@
 
 > https://play.google.com/store/apps/details?id=com.mobvantage.CashForApps&hl=en
 
-![-w400](http://oank2tr1f.bkt.clouddn.com/15033033117434.jpg)
+![-w200](http://oank2tr1f.bkt.clouddn.com/15033033117434.jpg)
 
 ### 4. Lucky Day
 
@@ -81,8 +84,8 @@
 
 - 增加直接兑换
 
-![-w400](media/15033012953734/15034846344773.png)
-![-w400](media/15033012953734/15034846411920.png)
+![-w200](http://oank2tr1f.bkt.clouddn.com/15034846344773.png)
+![-w200](http://oank2tr1f.bkt.clouddn.com/15034846411920.png)
 
 
 ### 6. 购买份数限制
@@ -142,7 +145,3 @@
 
 - 机器人买的份数不大于N-1份商品的份数，N是总的商品数
 	
-
-
-
-
